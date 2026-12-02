@@ -17,14 +17,19 @@ Started as `gap_checker.py`, a scanner that found a steady 8 to 9 cent gap betwe
 | `bot/signals/` | Signal inputs: Polymarket price, large trades, smart-money wallets |
 | `large_wallet_tracker.py`, `longshot_wallet_scan.py`, `wallet_backtest.py` | Polymarket wallet research |
 
-## Results (Nov 2026)
+## Backtest (Nov 16, 2025 – Nov 15, 2026)
 
-| Test | Result |
-|---|---|
-| 1-year daily backtest, 456 markets | $100 → $95.77 (−4.2%), 102 bets |
-| Forecast accuracy (Brier, lower is better) | Model 0.0723 · Kalshi 0.0736 · Polymarket 0.0778 |
+![Bankroll over one year by model version](docs/backtest_chart.png)
 
-Slightly more accurate than Kalshi, not enough to beat fees. No proven edge, so the bot runs in practice mode only.
+| | V1 Market-only | V2 + Coin price | V3 Blend (current) |
+|---|---:|---:|---:|
+| Ending bankroll ($100 start) | $139.54 | $121.40 | **$177.81** |
+| Bets (won) | 93 (71%) | 124 (51%) | **106 (64%)** |
+| Worst drawdown | 19.4% | 30.8% | **24.4%** |
+| P&L without best 5 bets | +$13.14 | −$29.21 | **+$26.64** |
+| Forecast error (Brier; Kalshi 0.0629) | 0.0620 | 0.0623 | **0.0619** |
+
+Walk-forward: retrained weekly on settled markets only, then traded the next week blind. The edge is thin: most profit came from a handful of bets, and the blend was picked partly on this same year of data. Practice mode only.
 
 ## Run it
 
