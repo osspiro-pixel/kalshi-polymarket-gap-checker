@@ -7,7 +7,7 @@ brain flip).
 import time
 
 from . import config as C
-from .brain import hold_value
+from .decision_engine import hold_value
 
 
 def exposure(state):

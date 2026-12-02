@@ -51,7 +51,7 @@ WHALE_MIN_USD = 2000
 
 # ---------------------------------------------------------------- branches
 # Each branch nudges the brain's fair probability. Weights are KNOBS:
-# set them from backtest.py results, not vibes.
+# set them from wallet_backtest.py results, not vibes.
 W_POLY_PRICE = 0.5              # how much to trust Polymarket's price vs Kalshi's
 W_WHALE = 0.04                  # max prob shift from one suspicious whale trade
 W_SMART_WALLET = 0.08           # max prob shift from a luck-test-passed wallet
@@ -86,7 +86,7 @@ KILL_FILE = HERE / "STOP"       # create a file named STOP here to halt new entr
 
 LOG_DIR = HERE / "logs"
 
-# ---------------------------------------------------------------- daily strategy (bot/daily_live.py)
+# ---------------------------------------------------------------- daily strategy (bot/live_trader.py)
 # Values chosen by the walk-forward backtest (protect.py / power.py). Re-check after retraining.
 DAILY_MIN_EDGE = 0.04           # edge per contract after Kalshi's fee (chosen on Dec-May, better.py)
 DAILY_MAX_PRICE = 0.85          # never pay more than 85c (chosen on Dec-May, better.py)
