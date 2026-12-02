@@ -1,0 +1,91 @@
+Loading a year of real market data...
+5,126 price snapshots from 480 settled Kalshi markets.
+Trained on 470 markets that settled before 2026-11-12.
+
+=== Replaying 2026-11-12: Kalshi noon markets, 11:00 to 12:00 ET, bankroll $100.00 ===
+
+11:01 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 1.00   best edge -0.002 on YES
+  BTC above $   72,000   Kalshi 0.15/0.16   Polymarket 0.23   model 0.15   best edge -0.007 on NO
+  ETH above $    2,000   Kalshi 0.65/0.66   Polymarket 0.72   model 0.70   best edge +0.021 on YES
+
+11:06 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 1.00   best edge -0.002 on YES
+  BTC above $   72,000   Kalshi 0.34/0.35   Polymarket 0.23   model 0.34   best edge -0.011 on NO
+  ETH above $    2,000   Kalshi 0.86/0.87   Polymarket 0.72   model 0.88   best edge +0.000 on YES
+
+11:11 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 1.00   best edge -0.003 on YES
+  BTC above $   72,000   Kalshi 0.56/0.57   Polymarket 0.61   model 0.65   best edge +0.063 on YES   <- BUY 6 YES @ 0.57 ($3.53)
+  ETH above $    2,000   Kalshi 0.92/0.93   Polymarket 0.95   model 0.95   best edge +0.019 on YES
+
+11:16 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 1.00   best edge -0.004 on YES
+  BTC above $   72,000   Kalshi 0.35/0.36   Polymarket 0.61   model 0.44   best edge +0.064 on YES
+  ETH above $    2,000   Kalshi 0.77/0.79   Polymarket 0.95   model 0.86   best edge +0.055 on YES   <- BUY 8 YES @ 0.79 ($6.42)
+
+11:21 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 1.00   best edge -0.004 on YES
+  BTC above $   72,000   Kalshi 0.31/0.32   Polymarket 0.35   model 0.33   best edge -0.005 on YES
+  ETH above $    2,000   Kalshi 0.88/0.89   Polymarket 0.90   model 0.89   best edge -0.010 on YES
+
+11:26 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge -0.005 on NO
+  BTC above $   72,000   Kalshi 0.24/0.25   Polymarket 0.35   model 0.26   best edge +0.000 on YES
+  ETH above $    2,000   Kalshi 0.88/0.89   Polymarket 0.90   model 0.88   best edge -0.004 on NO
+
+11:31 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge -0.005 on NO
+  BTC above $   72,000   Kalshi 0.22/0.23   Polymarket 0.39   model 0.27   best edge +0.029 on YES
+  ETH above $    2,000   Kalshi 0.88/0.89   Polymarket 0.93   model 0.89   best edge -0.010 on YES
+
+11:36 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge -0.004 on NO
+  BTC above $   72,000   Kalshi 0.11/0.12   Polymarket 0.39   model 0.19   best edge +0.058 on YES
+  ETH above $    2,000   Kalshi 0.84/0.85   Polymarket 0.93   model 0.85   best edge -0.010 on YES
+
+11:41 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge -0.003 on NO
+  BTC above $   72,000   Kalshi 0.04/0.05   Polymarket 0.11   model 0.07   best edge +0.016 on YES
+  ETH above $    2,000   Kalshi 0.58/0.60   Polymarket 0.71   model 0.60   best edge -0.021 on YES
+
+11:46 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge -0.001 on NO
+  BTC above $   72,000   Kalshi 0.01/0.02   Polymarket 0.11   model 0.03   best edge +0.010 on YES
+  ETH above $    2,000   Kalshi 0.38/0.40   Polymarket 0.71   model 0.48   best edge +0.066 on YES
+
+11:51 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge +0.000 on NO
+  BTC above $   72,000   Kalshi 0.01/0.02   Polymarket 0.04   model 0.04   best edge +0.015 on YES
+  ETH above $    2,000   Kalshi 0.79/0.80   Polymarket 0.85   model 0.76   best edge +0.014 on NO
+
+11:56 ET
+  BTC above $   68,000   Kalshi 0.99/1.00   Polymarket 1.00   model 0.99   best edge +0.002 on NO
+  BTC above $   72,000   Kalshi 0.02/0.03   Polymarket 0.04   model 0.05   best edge +0.019 on YES
+  ETH above $    2,000   Kalshi 0.98/0.99   Polymarket 0.85   model 0.93   best edge +0.051 on NO
+
+12:00 ET - settlement
+  BTC above $72,000: bought YES -> LOST  -3.53
+  ETH above $2,000: bought YES -> WON  +1.58
+
+Bankroll after the day: $98.05
+
+
+=== Every bet, last 14 days of data, starting with $100 ===
+Date       Time   Coin  Market          Bet    Qty  Price  Result      P&L   Bankroll
+2026-10-23 11:56  ETH   above $2,400    NO       6   0.21    LOST    -1.33      98.67
+2026-10-24 11:06  BTC   above $80,000   NO      13   0.69     WON    +3.83     102.50
+2026-10-24 11:16  ETH   above $2,300    NO      10   0.29    LOST    -3.05      99.45
+2026-10-25 11:51  XRP   above $1.30     YES     17   0.20    LOST    -3.60      95.85
+2026-10-26 11:01  BTC   above $80,000   YES      9   0.77     WON    +1.95      97.80
+2026-10-26 11:06  XRP   above $1.30     YES      3   0.50    LOST    -1.56      96.24
+2026-11-01 11:31  BTC   above $78,000   YES      5   0.43     WON    +2.76      99.00
+2026-11-03 11:36  ETH   above $2,300    YES     19   0.06    LOST    -1.22      97.78
+2026-11-10 11:41  ETH   above $2,000    NO      14   0.08    LOST    -1.20      96.58
+2026-11-11 11:11  BTC   above $74,000   YES      4   0.56     WON    +1.69      98.27
+2026-11-12 11:11  BTC   above $72,000   YES      6   0.57    LOST    -3.53      94.74
+2026-11-12 11:16  ETH   above $2,000    YES      8   0.79     WON    +1.58      96.32
+
+12 bets, 5 won, 5 days with no bet. $100.00 -> $96.32 (-3.68)
+
+Replay any day:  replay_demo.bat 2026-11-15
