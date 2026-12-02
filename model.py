@@ -43,8 +43,8 @@ from datetime import datetime, timezone
 import numpy as np
 
 sys.modules.setdefault("requests", types.ModuleType("requests"))
-import sim  # noqa: E402
-from bot.brain import kalshi_fee_per  # noqa: E402
+import market_simulator as sim  # noqa: E402
+from bot.decision_engine import kalshi_fee_per  # noqa: E402
 
 STEP_H = 6
 END_BUFFER = 3600          # stop looking this many seconds before close
