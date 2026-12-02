@@ -1,0 +1,19 @@
+# secrets
+bot/.env
+*.pem
+
+# downloaded data and outputs
+sim_cache/
+bot/logs/
+reports/
+*_log.txt
+*_report.md
+*_bets.csv
+sim_trades_*.csv
+snapshots*.csv
+whales.csv
+longshot_wallets.csv
+trades.json
+bets_analysis.json
+
+__pycache__/
